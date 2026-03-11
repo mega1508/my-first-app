@@ -1,0 +1,23 @@
+{
+  "name": "my-first-pkg",
+  "version": "1.0.0",
+  "description": "creating first package to publish in github",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mega1508/my-first-app.git"
+  },
+  "author": "mega",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mega1508/my-first-app/issues"
+  },
+  "homepage": "https://github.com/mega1508/my-first-app#readme",
+  "dependencies": {
+    "lodash": "^4.17.23",
+    "rxjs": "^7.8.2"
+  }
+}
